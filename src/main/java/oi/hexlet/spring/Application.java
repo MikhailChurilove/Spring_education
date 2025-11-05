@@ -16,4 +16,9 @@ public class Application {
     String home() {
         return "Hello World!";
     }
+
+    @GetMapping("/secret")
+    String home() {
+        return "Secret Hello World!";
+    }
 }
